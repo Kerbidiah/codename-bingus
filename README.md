@@ -58,6 +58,6 @@ Create a bingo board by clicking the "Get Started" button and enter the tiles yo
 The original contributors to the repository are:
 
 - [Alex Janninck](https://www.github.com/Kerbidiah/)
-- [Zayaan Saleem](https://www.github.com/zsaleem8/)
+- [Zayaan Saleem](https://www.github.com/zayaanus/)
 - [Nathaniel Farrell](https://www.github.com/nfarrell2/)
 - [Devin Bell](https://www.github.com/devinpbell/)
